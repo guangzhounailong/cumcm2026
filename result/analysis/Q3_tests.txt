@@ -1,0 +1,13 @@
+test_boundary_switch_is_after_four_hours (test_q3_model.Q3ModelTest.test_boundary_switch_is_after_four_hours) ... ok
+test_event_uses_wettest_node_and_returns_safe_upper_bound (test_q3_model.Q3ModelTest.test_event_uses_wettest_node_and_returns_safe_upper_bound) ... ok
+test_integrated_flux_matches_high_order_quadrature (test_q3_model.Q3ModelTest.test_integrated_flux_matches_high_order_quadrature) ... ok
+test_integrated_step_conserves_moisture_balance (test_q3_model.Q3ModelTest.test_integrated_step_conserves_moisture_balance) ... ok
+test_mean_uses_duration_weighted_interpolated_data (test_q3_model.Q3ModelTest.test_mean_uses_duration_weighted_interpolated_data) ... ok
+test_restart_preserves_q2_nodes (test_q3_model.Q3ModelTest.test_restart_preserves_q2_nodes) ... ok
+test_stepper_matches_original_q2_solver (test_q3_model.Q3ModelTest.test_stepper_matches_original_q2_solver) ... ok
+test_uniform_equilibrium_is_preserved (test_q3_model.Q3ModelTest.test_uniform_equilibrium_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.599s
+
+OK

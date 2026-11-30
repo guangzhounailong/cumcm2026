@@ -1,0 +1,12 @@
+test_cells_must_match_output_grid (test_q2_model.Q2ModelTest.test_cells_must_match_output_grid) ... ok
+test_environment_comes_from_interpolated_file (test_q2_model.Q2ModelTest.test_environment_comes_from_interpolated_file) ... ok
+test_material_properties_are_positive (test_q2_model.Q2ModelTest.test_material_properties_are_positive) ... ok
+test_short_coupled_solution_is_finite_and_has_expected_shape (test_q2_model.Q2ModelTest.test_short_coupled_solution_is_finite_and_has_expected_shape) ... ok
+test_identical_solutions_have_zero_difference (test_validate_discretization_q2.DiscretizationValidationTest.test_identical_solutions_have_zero_difference) ... ok
+test_q1_parameters_require_over_250_times_the_work_units (test_validate_discretization_q2.DiscretizationValidationTest.test_q1_parameters_require_over_250_times_the_work_units) ... ok
+test_short_solution_cannot_be_used_for_paper_point_accuracy (test_validate_discretization_q2.DiscretizationValidationTest.test_short_solution_cannot_be_used_for_paper_point_accuracy) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+OK

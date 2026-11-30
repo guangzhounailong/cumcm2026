@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local working files
+.DS_Store
+/.image2ppt-venv/
+/.codex_tmp/
+/tmp/
+/output/
+/*.zip
+/*.docx
+
+# LaTeX build intermediates
+/Latex_template2/*.aux
+/Latex_template2/*.bbl
+/Latex_template2/*.blg
+/Latex_template2/*.fdb_latexmk
+/Latex_template2/*.fls
+/Latex_template2/*.log
+/Latex_template2/*.out
+/Latex_template2/*.xdv
+/Latex_template2/*.synctex.gz
+
+# Duplicate result archives and TIFF export
+/result/Q[234]/Q[234].zip
+/result/pre/attachment1_conditions_plateau.tiff

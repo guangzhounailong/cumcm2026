@@ -1,0 +1,1044 @@
+{
+  "summaries": {
+    "A": {
+      "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+      "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+      "group": "A",
+      "appendix": 3,
+      "shrink": false,
+      "cells": 80,
+      "nominal_early_dt_s": 1.0,
+      "late_dt_s": 10.0,
+      "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+      "finish_seconds": 206925.341796875,
+      "finish_hours": 57.47926161024306,
+      "event_bracket_seconds": [
+        206925.33203125,
+        206925.341796875
+      ],
+      "event_tolerance_seconds": 0.01,
+      "max_final_moisture": 0.1499999998904195,
+      "final_radius_cm": 2.0,
+      "ambient_means": [
+        50.00198059587471,
+        0.04999571715049656
+      ],
+      "plateau_interval_seconds": [
+        9164,
+        14400
+      ],
+      "radius_extrapolated": false,
+      "max_mass_residual_relative": 1.5673736818237505e-14,
+      "max_material_temporal_moisture_increase": 8.881784197001252e-16,
+      "max_picard_iterations": 5,
+      "elapsed_seconds": 17.66014166700188
+    },
+    "B": {
+      "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+      "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+      "group": "B",
+      "appendix": 3,
+      "shrink": true,
+      "cells": 80,
+      "nominal_early_dt_s": 1.0,
+      "late_dt_s": 10.0,
+      "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+      "finish_seconds": 90896.40625,
+      "finish_hours": 25.24900173611111,
+      "event_bracket_seconds": [
+        90896.396484375,
+        90896.40625
+      ],
+      "event_tolerance_seconds": 0.01,
+      "max_final_moisture": 0.14999999941035871,
+      "final_radius_cm": 1.203,
+      "ambient_means": [
+        50.00198059587471,
+        0.04999571715049656
+      ],
+      "plateau_interval_seconds": [
+        9164,
+        14400
+      ],
+      "radius_extrapolated": false,
+      "max_mass_residual_relative": 6.791952621236252e-15,
+      "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+      "max_picard_iterations": 6,
+      "elapsed_seconds": 12.492596124997362
+    },
+    "C": {
+      "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+      "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+      "group": "C",
+      "appendix": 4,
+      "shrink": false,
+      "cells": 80,
+      "nominal_early_dt_s": 1.0,
+      "late_dt_s": 10.0,
+      "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+      "finish_seconds": 467460.72265625,
+      "finish_hours": 129.85020073784722,
+      "event_bracket_seconds": [
+        467460.712890625,
+        467460.72265625
+      ],
+      "event_tolerance_seconds": 0.01,
+      "max_final_moisture": 0.14999999854760793,
+      "final_radius_cm": 2.0,
+      "ambient_means": [
+        50.00198059587471,
+        0.04999571715049656
+      ],
+      "plateau_interval_seconds": [
+        9164,
+        14400
+      ],
+      "radius_extrapolated": false,
+      "max_mass_residual_relative": 9.926699984883754e-15,
+      "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+      "max_picard_iterations": 5,
+      "elapsed_seconds": 28.951957125012996
+    },
+    "D": {
+      "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+      "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+      "group": "D",
+      "appendix": 4,
+      "shrink": true,
+      "cells": 80,
+      "nominal_early_dt_s": 1.0,
+      "late_dt_s": 10.0,
+      "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+      "finish_seconds": 183947.177734375,
+      "finish_hours": 51.09643825954861,
+      "event_bracket_seconds": [
+        183947.16796875,
+        183947.177734375
+      ],
+      "event_tolerance_seconds": 0.01,
+      "max_final_moisture": 0.14999999808039294,
+      "final_radius_cm": 1.2,
+      "ambient_means": [
+        50.00198059587471,
+        0.04999571715049656
+      ],
+      "plateau_interval_seconds": [
+        9164,
+        14400
+      ],
+      "radius_extrapolated": false,
+      "max_mass_residual_relative": 1.4454668399041256e-14,
+      "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+      "max_picard_iterations": 5,
+      "elapsed_seconds": 17.527329666001606
+    }
+  },
+  "stages": {
+    "A": [
+      {
+        "group": "A",
+        "stage": "环境变化段",
+        "start_h": 0.0,
+        "end_h": 4.0,
+        "duration_h": 4.0,
+        "mean_moisture_drop": 1.4147898630470759,
+        "mean_q_kg_per_kg_h": 0.35369746576176897,
+        "max_center_surface_gap_sampled": 1.0655629272978049,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 9.458027816477681
+      },
+      {
+        "group": "A",
+        "stage": "恒定环境前半失水段",
+        "start_h": 4.0,
+        "end_h": 7.263234989413752,
+        "duration_h": 3.2632349894137516,
+        "mean_moisture_drop": 0.5055234072808608,
+        "mean_q_kg_per_kg_h": 0.15491480353723447,
+        "max_center_surface_gap_sampled": 0.6382859378233833,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 0.17939651400993029
+      },
+      {
+        "group": "A",
+        "stage": "恒定环境后半失水段",
+        "start_h": 7.263234989413752,
+        "end_h": 57.47926161024306,
+        "duration_h": 50.216026620829304,
+        "mean_moisture_drop": 0.5055234072808608,
+        "mean_q_kg_per_kg_h": 0.010066973460444453,
+        "max_center_surface_gap_sampled": 0.4197352449155808,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 3.751102205115902e-07
+      }
+    ],
+    "B": [
+      {
+        "group": "B",
+        "stage": "环境变化段",
+        "start_h": 0.0,
+        "end_h": 4.0,
+        "duration_h": 4.0,
+        "mean_moisture_drop": 1.6220700273448598,
+        "mean_q_kg_per_kg_h": 0.40551750683621496,
+        "max_center_surface_gap_sampled": 1.0256966986441467,
+        "radius_drop_cm": 0.5229999999999999,
+        "max_temperature_lag_C_sampled": 9.13415081123182
+      },
+      {
+        "group": "B",
+        "stage": "恒定环境前半失水段",
+        "start_h": 4.0,
+        "end_h": 6.098690101904826,
+        "duration_h": 2.098690101904826,
+        "mean_moisture_drop": 0.4018633607191491,
+        "mean_q_kg_per_kg_h": 0.1914829446969838,
+        "max_center_surface_gap_sampled": 0.43613207626075245,
+        "radius_drop_cm": 0.10655284366857387,
+        "max_temperature_lag_C_sampled": 0.1714517595840661
+      },
+      {
+        "group": "B",
+        "stage": "恒定环境后半失水段",
+        "start_h": 6.098690101904826,
+        "end_h": 25.24900173611111,
+        "duration_h": 19.150311634206282,
+        "mean_moisture_drop": 0.4018633607191492,
+        "mean_q_kg_per_kg_h": 0.02098469040061682,
+        "max_center_surface_gap_sampled": 0.2901133206985947,
+        "radius_drop_cm": 0.16744715633142615,
+        "max_temperature_lag_C_sampled": 2.110890079930595e-08
+      }
+    ],
+    "C": [
+      {
+        "group": "C",
+        "stage": "环境变化段",
+        "start_h": 0.0,
+        "end_h": 4.0,
+        "duration_h": 4.0,
+        "mean_moisture_drop": 0.942433046522624,
+        "mean_q_kg_per_kg_h": 0.235608261630656,
+        "max_center_surface_gap_sampled": 1.8815080115445024,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 11.169865484359718
+      },
+      {
+        "group": "C",
+        "stage": "恒定环境前半失水段",
+        "start_h": 4.0,
+        "end_h": 11.877795507121778,
+        "duration_h": 7.877795507121779,
+        "mean_moisture_drop": 0.7446375518077145,
+        "mean_q_kg_per_kg_h": 0.09452359497457612,
+        "max_center_surface_gap_sampled": 1.8797716118537202,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 0.24684736616435998
+      },
+      {
+        "group": "C",
+        "stage": "恒定环境后半失水段",
+        "start_h": 11.877795507121778,
+        "end_h": 129.85020073784722,
+        "duration_h": 117.97240523072544,
+        "mean_moisture_drop": 0.7446375518077146,
+        "mean_q_kg_per_kg_h": 0.006311963805021895,
+        "max_center_surface_gap_sampled": 1.1924878096756537,
+        "radius_drop_cm": 0.0,
+        "max_temperature_lag_C_sampled": 1.348807627736097e-08
+      }
+    ],
+    "D": [
+      {
+        "group": "D",
+        "stage": "环境变化段",
+        "start_h": 0.0,
+        "end_h": 4.0,
+        "duration_h": 4.0,
+        "mean_moisture_drop": 1.126409067232788,
+        "mean_q_kg_per_kg_h": 0.281602266808197,
+        "max_center_surface_gap_sampled": 1.7746952235867863,
+        "radius_drop_cm": 0.5229999999999999,
+        "max_temperature_lag_C_sampled": 10.636994555932365
+      },
+      {
+        "group": "D",
+        "stage": "恒定环境前半失水段",
+        "start_h": 4.0,
+        "end_h": 8.241679229080859,
+        "duration_h": 4.24167922908086,
+        "mean_moisture_drop": 0.652621174338815,
+        "mean_q_kg_per_kg_h": 0.15385915320151003,
+        "max_center_surface_gap_sampled": 1.665177857692253,
+        "radius_drop_cm": 0.1718003014979408,
+        "max_temperature_lag_C_sampled": 0.18175456847141191
+      },
+      {
+        "group": "D",
+        "stage": "恒定环境后半失水段",
+        "start_h": 8.241679229080859,
+        "end_h": 51.09643825954861,
+        "duration_h": 42.85475903046775,
+        "mean_moisture_drop": 0.6526211743388151,
+        "mean_q_kg_per_kg_h": 0.015228674460048455,
+        "max_center_surface_gap_sampled": 0.9361416294513183,
+        "radius_drop_cm": 0.10519969850205935,
+        "max_temperature_lag_C_sampled": 4.9717301023528455e-09
+      }
+    ]
+  },
+  "effects": {
+    "shrink_appendix3_h": -32.230259874131946,
+    "shrink_appendix4_h": -78.7537624782986,
+    "properties_fixed_h": 72.37093912760416,
+    "properties_shrink_h": 25.8474365234375,
+    "interaction_h": -46.52350260416665,
+    "total_D_minus_A_h": -6.382823350694444
+  },
+  "same_time": [
+    {
+      "group": "A",
+      "time_h": 4.0,
+      "C_max": 1.4536313697144227,
+      "C_mean": 1.135210136952924,
+      "C_center_surface_gap": 0.6382859378233833,
+      "q_kg_per_kg_s": 6.123883455128315e-05
+    },
+    {
+      "group": "B",
+      "time_h": 4.0,
+      "C_max": 1.1443751333112389,
+      "C_mean": 0.92792997265514,
+      "C_center_surface_gap": 0.43613207626075245,
+      "q_kg_per_kg_s": 7.132111653898295e-05
+    },
+    {
+      "group": "C",
+      "time_h": 4.0,
+      "C_max": 2.4548012174960516,
+      "C_mean": 1.6075669534773758,
+      "C_center_surface_gap": 1.8797716118537202,
+      "q_kg_per_kg_s": 4.201356845138651e-05
+    },
+    {
+      "group": "D",
+      "time_h": 4.0,
+      "C_max": 2.2417400281739077,
+      "C_mean": 1.4235909327672118,
+      "C_center_surface_gap": 1.665177857692253,
+      "q_kg_per_kg_s": 5.7056430113110876e-05
+    },
+    {
+      "group": "A",
+      "time_h": 6.0,
+      "C_max": 1.017069360394286,
+      "C_mean": 0.7817862465592411,
+      "C_center_surface_gap": 0.484198326247243,
+      "q_kg_per_kg_s": 3.863002535972371e-05
+    },
+    {
+      "group": "B",
+      "time_h": 6.0,
+      "C_max": 0.6795445044878023,
+      "C_mean": 0.5396897030065076,
+      "C_center_surface_gap": 0.2946585572171929,
+      "q_kg_per_kg_s": 3.899740670976569e-05
+    },
+    {
+      "group": "C",
+      "time_h": 6.0,
+      "C_max": 2.1999867497868753,
+      "C_mean": 1.3458381534869137,
+      "C_center_surface_gap": 1.7554285798137534,
+      "q_kg_per_kg_s": 3.156499622581002e-05
+    },
+    {
+      "group": "D",
+      "time_h": 6.0,
+      "C_max": 1.719558789036824,
+      "C_mean": 1.0652197003570123,
+      "C_center_surface_gap": 1.298855748167348,
+      "q_kg_per_kg_s": 4.316824730352017e-05
+    },
+    {
+      "group": "A",
+      "time_h": 12.0,
+      "C_max": 0.45625100987591255,
+      "C_mean": 0.33680482061070705,
+      "C_center_surface_gap": 0.29196198951126756,
+      "q_kg_per_kg_s": 9.143464257131874e-06
+    },
+    {
+      "group": "B",
+      "time_h": 12.0,
+      "C_max": 0.2554298508580566,
+      "C_mean": 0.19858006582374643,
+      "C_center_surface_gap": 0.1711719231980278,
+      "q_kg_per_kg_s": 4.392591090965671e-06
+    },
+    {
+      "group": "C",
+      "time_h": 12.0,
+      "C_max": 1.4339991127833072,
+      "C_mean": 0.8557971346130748,
+      "C_center_surface_gap": 1.1825993981671508,
+      "q_kg_per_kg_s": 1.611231979725279e-05
+    },
+    {
+      "group": "D",
+      "time_h": 12.0,
+      "C_max": 0.7377840384511231,
+      "C_mean": 0.47606152990050915,
+      "C_center_surface_gap": 0.5707888467247489,
+      "q_kg_per_kg_s": 1.4999932637933021e-05
+    },
+    {
+      "group": "A",
+      "time_h": 18.0,
+      "C_max": 0.29889770448635683,
+      "C_mean": 0.2269222824274092,
+      "C_center_surface_gap": 0.21435104878162067,
+      "q_kg_per_kg_s": 2.7640750843391674e-06
+    },
+    {
+      "group": "B",
+      "time_h": 18.0,
+      "C_max": 0.18171748679457145,
+      "C_mean": 0.14702881090359937,
+      "C_center_surface_gap": 0.1217006110943886,
+      "q_kg_per_kg_s": 1.3207457726110434e-06
+    },
+    {
+      "group": "C",
+      "time_h": 18.0,
+      "C_max": 0.9691624406978342,
+      "C_mean": 0.5940011231360443,
+      "C_center_surface_gap": 0.8074460828582734,
+      "q_kg_per_kg_s": 8.937651255125143e-06
+    },
+    {
+      "group": "D",
+      "time_h": 18.0,
+      "C_max": 0.40882507742458185,
+      "C_mean": 0.28037909660273974,
+      "C_center_surface_gap": 0.31961433599385375,
+      "q_kg_per_kg_s": 5.168372228037106e-06
+    },
+    {
+      "group": "A",
+      "time_h": 24.0,
+      "C_max": 0.23783110126276252,
+      "C_mean": 0.18579815839315916,
+      "C_center_surface_gap": 0.1713409668754009,
+      "q_kg_per_kg_s": 1.3195533789492047e-06
+    },
+    {
+      "group": "B",
+      "time_h": 24.0,
+      "C_max": 0.15383511277146417,
+      "C_mean": 0.12699790349908308,
+      "C_center_surface_gap": 0.09888699482390684,
+      "q_kg_per_kg_s": 6.581263517688726e-07
+    },
+    {
+      "group": "C",
+      "time_h": 24.0,
+      "C_max": 0.7019844479737953,
+      "C_mean": 0.44510635903616724,
+      "C_center_surface_gap": 0.5863873589488403,
+      "q_kg_per_kg_s": 5.2481097499566774e-06
+    },
+    {
+      "group": "D",
+      "time_h": 24.0,
+      "C_max": 0.2851620931093521,
+      "C_mean": 0.20541369670924253,
+      "C_center_surface_gap": 0.2178220060411592,
+      "q_kg_per_kg_s": 2.304899656836719e-06
+    },
+    {
+      "group": "A",
+      "time_h": 25.24900173611111,
+      "C_max": 0.22964392746465512,
+      "C_mean": 0.1802151627929544,
+      "C_center_surface_gap": 0.1650367720432122,
+      "q_kg_per_kg_s": 1.1689150616757066e-06
+    },
+    {
+      "group": "B",
+      "time_h": 25.24900173611111,
+      "C_max": 0.14999999941035871,
+      "C_mean": 0.12420325121684175,
+      "C_center_surface_gap": 0.09558687124241164,
+      "q_kg_per_kg_s": 5.875193373167778e-07
+    },
+    {
+      "group": "C",
+      "time_h": 25.24900173611111,
+      "C_max": 0.661907214174342,
+      "C_mean": 0.4226882746958535,
+      "C_center_surface_gap": 0.5527146661160076,
+      "q_kg_per_kg_s": 4.735746472627017e-06
+    },
+    {
+      "group": "D",
+      "time_h": 25.24900173611111,
+      "C_max": 0.2695831647251234,
+      "C_mean": 0.19574905433349707,
+      "C_center_surface_gap": 0.20450926330740635,
+      "q_kg_per_kg_s": 2.0054110413593355e-06
+    }
+  ],
+  "same_mean_moisture": [
+    {
+      "group": "A",
+      "target_C_mean": 2.0,
+      "time_h": 1.1602876091830459,
+      "C_max": 2.4950248746417514,
+      "C_center_surface_gap": 1.0653721240628005,
+      "q_kg_per_kg_s": 0.00011079041296770426,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "B",
+      "target_C_mean": 2.0,
+      "time_h": 1.0761842205025929,
+      "C_max": 2.4848732645512683,
+      "C_center_surface_gap": 1.0240459358337035,
+      "q_kg_per_kg_s": 0.00012736162359511008,
+      "radius_cm": 1.7801344718685281
+    },
+    {
+      "group": "C",
+      "target_C_mean": 2.0,
+      "time_h": 1.8568026003200402,
+      "C_max": 2.549774298086443,
+      "C_center_surface_gap": 1.7299917727538836,
+      "q_kg_per_kg_s": 6.167569592734331e-05,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "D",
+      "target_C_mean": 2.0,
+      "time_h": 1.6353164783102476,
+      "C_max": 2.549619889510397,
+      "C_center_surface_gap": 1.6710784579047795,
+      "q_kg_per_kg_s": 7.898819104344808e-05,
+      "radius_cm": 1.6818906293836013
+    },
+    {
+      "group": "A",
+      "target_C_mean": 1.0,
+      "time_h": 4.661097639986233,
+      "C_max": 1.2861182303859224,
+      "C_center_surface_gap": 0.5781680242792131,
+      "q_kg_per_kg_s": 5.263635911649702e-05,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "B",
+      "target_C_mean": 1.0,
+      "time_h": 3.7294321671280666,
+      "C_max": 1.2317615885828719,
+      "C_center_surface_gap": 0.46499337537668584,
+      "q_kg_per_kg_s": 7.670904717218344e-05,
+      "radius_cm": 1.4948574769695477
+    },
+    {
+      "group": "C",
+      "target_C_mean": 1.0,
+      "time_h": 9.788926699162758,
+      "C_max": 1.6810326630320842,
+      "C_center_surface_gap": 1.3770346756036054,
+      "q_kg_per_kg_s": 2.0320181622238586e-05,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "D",
+      "target_C_mean": 1.0,
+      "time_h": 6.433635451465006,
+      "C_max": 1.6132694727072363,
+      "C_center_surface_gap": 1.2200426524561128,
+      "q_kg_per_kg_s": 4.042801465478986e-05,
+      "radius_cm": 1.3583891237472598
+    },
+    {
+      "group": "A",
+      "target_C_mean": 0.5,
+      "time_h": 8.750608221957528,
+      "C_max": 0.667283850789986,
+      "C_center_surface_gap": 0.3649968646262935,
+      "q_kg_per_kg_s": 2.0183301521055675e-05,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "B",
+      "target_C_mean": 0.5,
+      "time_h": 6.297149113055281,
+      "C_max": 0.6322739887572549,
+      "C_center_surface_gap": 0.2815623623258816,
+      "q_kg_per_kg_s": 3.529262495270684e-05,
+      "radius_cm": 1.36330263193001
+    },
+    {
+      "group": "C",
+      "target_C_mean": 0.5,
+      "time_h": 21.403123426027605,
+      "C_max": 0.8003968913747533,
+      "C_center_surface_gap": 0.6684348827325459,
+      "q_kg_per_kg_s": 6.557303319336864e-06,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "D",
+      "target_C_mean": 0.5,
+      "time_h": 11.574404710934937,
+      "C_max": 0.7779563258065106,
+      "C_center_surface_gap": 0.6005886969966597,
+      "q_kg_per_kg_s": 1.6274231848270522e-05,
+      "radius_cm": 1.2522559528906505
+    },
+    {
+      "group": "A",
+      "target_C_mean": 0.2,
+      "time_h": 21.403186874795257,
+      "C_max": 0.25880280315935034,
+      "C_center_surface_gap": 0.18691702810854824,
+      "q_kg_per_kg_s": 1.7512046320244447e-06,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "B",
+      "target_C_mean": 0.2,
+      "time_h": 11.91132004566199,
+      "C_max": 0.25746112742402694,
+      "C_center_surface_gap": 0.17229084268248282,
+      "q_kg_per_kg_s": 4.50635720021857e-06,
+      "radius_cm": 1.24888679954338
+    },
+    {
+      "group": "C",
+      "target_C_mean": 0.2,
+      "time_h": 56.52888376227776,
+      "C_max": 0.27704084191105904,
+      "C_center_surface_gap": 0.21736857249188257,
+      "q_kg_per_kg_s": 7.741241814943907e-07,
+      "radius_cm": 2.0
+    },
+    {
+      "group": "D",
+      "target_C_mean": 0.2,
+      "time_h": 24.678259132130744,
+      "C_max": 0.27642183234398743,
+      "C_center_surface_gap": 0.21037189226285544,
+      "q_kg_per_kg_s": 2.1340834561361056e-06,
+      "radius_cm": 1.2036434817357387
+    }
+  ],
+  "validation": {
+    "A": {
+      "基准": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 1.0,
+        "late_dt_s": 10.0,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206925.341796875,
+        "finish_hours": 57.47926161024306,
+        "event_bracket_seconds": [
+          206925.33203125,
+          206925.341796875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999998904195,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.5673736818237505e-14,
+        "max_material_temporal_moisture_increase": 8.881784197001252e-16,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 17.66014166700188
+      },
+      "时间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206911.142578125,
+        "finish_hours": 57.4753173828125,
+        "event_bracket_seconds": [
+          206911.1328125,
+          206911.142578125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999942888503,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 6.922567094721565e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 30.591767167003127
+      },
+      "空间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206917.9296875,
+        "finish_hours": 57.47720269097222,
+        "event_bracket_seconds": [
+          206917.919921875,
+          206917.9296875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.149999999921115,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.0100852616197503e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 36.353199624994886
+      }
+    },
+    "B": {
+      "基准": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 1.0,
+        "late_dt_s": 10.0,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90896.40625,
+        "finish_hours": 25.24900173611111,
+        "event_bracket_seconds": [
+          90896.396484375,
+          90896.40625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999941035871,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 6.791952621236252e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 12.492596124997362
+      },
+      "时间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90885.703125,
+        "finish_hours": 25.246028645833334,
+        "event_bracket_seconds": [
+          90885.693359375,
+          90885.703125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999328424932,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 9.404242090942504e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 22.291531708004186
+      },
+      "空间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90893.876953125,
+        "finish_hours": 25.248299153645835,
+        "event_bracket_seconds": [
+          90893.8671875,
+          90893.876953125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999949018308,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.3336452596042508e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 7,
+        "elapsed_seconds": 24.131182917000842
+      }
+    },
+    "C": {
+      "基准": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 1.0,
+        "late_dt_s": 10.0,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467460.72265625,
+        "finish_hours": 129.85020073784722,
+        "event_bracket_seconds": [
+          467460.712890625,
+          467460.72265625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999854760793,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 9.926699984883754e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 28.951957125012996
+      },
+      "时间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467446.40625,
+        "finish_hours": 129.84622395833333,
+        "event_bracket_seconds": [
+          467446.396484375,
+          467446.40625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999997390745,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.420721575261126e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 4,
+        "elapsed_seconds": 52.74690625000221
+      },
+      "空间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467440.8984375,
+        "finish_hours": 129.84469401041667,
+        "event_bracket_seconds": [
+          467440.888671875,
+          467440.8984375
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999871986686,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.8111873656630007e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 61.79384666700207
+      }
+    },
+    "D": {
+      "基准": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 1.0,
+        "late_dt_s": 10.0,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183947.177734375,
+        "finish_hours": 51.09643825954861,
+        "event_bracket_seconds": [
+          183947.16796875,
+          183947.177734375
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999808039294,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.4454668399041256e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 17.527329666001606
+      },
+      "时间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183935.13671875,
+        "finish_hours": 51.09309353298611,
+        "event_bracket_seconds": [
+          183935.126953125,
+          183935.13671875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999832954725,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.0898315757650007e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 32.75241491700581
+      },
+      "空间加密": {
+        "model_sha256": "43478697e7e1d5fe8aa6ceb9d39519d9eeb7c4abc8e2e2a6890b1e1a1cf68def",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183940.60546875,
+        "finish_hours": 51.09461263020833,
+        "event_bracket_seconds": [
+          183940.595703125,
+          183940.60546875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999994175982,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.751611574757251e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 37.066335958996206
+      }
+    }
+  }
+}

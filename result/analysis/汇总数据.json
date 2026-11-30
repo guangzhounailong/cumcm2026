@@ -1,0 +1,1892 @@
+{
+  "checks": {
+    "Q2_tests_pass": true,
+    "Q3_tests_pass": true,
+    "Q4_tests_pass": true,
+    "thomas_max_error": 2.7755575615628914e-17,
+    "Q1_equilibrium_T_max_error": 1.0658141036401503e-14,
+    "Q1_equilibrium_C_max_error": 7.105427357601002e-15,
+    "Q2_equilibrium_T_max_error": 2.1316282072803006e-14,
+    "Q2_equilibrium_C_max_error": 8.881784197001252e-15,
+    "interpolation_max_error_T_C": [
+      3.3333333391283304e-06,
+      5.000000000001531e-06
+    ],
+    "signature": {
+      "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+      "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+      "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+      "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+      "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+      "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+      "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+      "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+      "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+      "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+      "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+      "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+    }
+  },
+  "comparisons": {
+    "Q1": {
+      "space_coarse / base": {
+        "T_max": 5.750871093113119e-06,
+        "T_location": [
+          300,
+          20
+        ],
+        "T_paper": 5.750871093113119e-06,
+        "T_rounded_changes": 367,
+        "C_max": 0.001347799965397467,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 8.695224230548249e-05,
+        "C_rounded_changes": 1341
+      },
+      "base / space_fine": {
+        "T_max": 1.4377107042662374e-06,
+        "T_location": [
+          300,
+          20
+        ],
+        "T_paper": 1.4377107042662374e-06,
+        "T_rounded_changes": 87,
+        "C_max": 0.00030155072956539186,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 2.17174884871163e-05,
+        "C_rounded_changes": 346
+      },
+      "time_coarse / base": {
+        "T_max": 2.9865600858158814e-05,
+        "T_location": [
+          898,
+          0
+        ],
+        "T_paper": 2.986497938195498e-05,
+        "T_rounded_changes": 7226,
+        "C_max": 6.611450375171302e-05,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 6.389028862407997e-06,
+        "C_rounded_changes": 167
+      },
+      "base / time_fine": {
+        "T_max": 1.493301008181902e-05,
+        "T_location": [
+          898,
+          0
+        ],
+        "T_paper": 1.4932700580061464e-05,
+        "T_rounded_changes": 3652,
+        "C_max": 3.308405636737177e-05,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 3.194561507768867e-06,
+        "C_rounded_changes": 76
+      }
+    },
+    "Q2": {
+      "space_coarse / space_medium": {
+        "T_max": 7.953965617701897e-05,
+        "T_location": [
+          2940,
+          20
+        ],
+        "T_paper": 5.152764344984462e-05,
+        "T_rounded_changes": 30074,
+        "C_max": 0.01062950772706106,
+        "C_location": [
+          2,
+          20
+        ],
+        "C_paper": 4.6676614539276073e-05,
+        "C_rounded_changes": 32373
+      },
+      "space_medium / fine": {
+        "T_max": 1.9884964899574697e-05,
+        "T_location": [
+          2940,
+          20
+        ],
+        "T_paper": 1.2881836795486379e-05,
+        "T_rounded_changes": 7550,
+        "C_max": 0.004911487686203753,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 1.1672814799634779e-05,
+        "C_rounded_changes": 9351
+      },
+      "time_coarse / time_medium": {
+        "T_max": 0.00043558459779191594,
+        "T_location": [
+          1305,
+          0
+        ],
+        "T_paper": 0.0003690599471042333,
+        "T_rounded_changes": 181671,
+        "C_max": 0.0010818230210150048,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 2.2845712262631324e-05,
+        "C_rounded_changes": 13435
+      },
+      "time_medium / fine": {
+        "T_max": 0.0002178264901644411,
+        "T_location": [
+          1306,
+          0
+        ],
+        "T_paper": 0.0001845229815842231,
+        "T_rounded_changes": 126697,
+        "C_max": 0.0005708143091651685,
+        "C_location": [
+          1,
+          20
+        ],
+        "C_paper": 1.1423269825394655e-05,
+        "C_rounded_changes": 6746
+      },
+      "base / fine": {
+        "T_max": 0.0006672444608000205,
+        "T_location": [
+          1300,
+          0
+        ],
+        "T_paper": 0.0005596580583073774,
+        "T_rounded_changes": 197181,
+        "C_max": 0.014731262203440565,
+        "C_location": [
+          2,
+          20
+        ],
+        "C_paper": 6.70747464583954e-05,
+        "C_rounded_changes": 47747
+      },
+      "base / tight": {
+        "T_max": 3.979039320256561e-13,
+        "T_location": [
+          5936,
+          1
+        ],
+        "T_paper": 1.8474111129762605e-13,
+        "T_rounded_changes": 0,
+        "C_max": 6.306066779870889e-14,
+        "C_location": [
+          5340,
+          0
+        ],
+        "C_paper": 5.81756864903582e-14,
+        "C_rounded_changes": 0
+      }
+    },
+    "Q3": {
+      "base": {
+        "finish_seconds": 206921.54296875,
+        "finish_hours": 57.478206380208334,
+        "event_bracket_seconds": [
+          206921.533203125,
+          206921.54296875
+        ],
+        "max_final_moisture": 0.1499999999585876,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 80,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 5,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206921.54282658294,
+          206609.00779341764,
+          205670.39777097947,
+          204102.6605075826,
+          201900.5669235958,
+          199056.48643949404,
+          195560.03867744372,
+          191397.5886861723,
+          186551.52011923192,
+          180999.1952176563,
+          174711.43951026458,
+          167650.28642803486,
+          159765.51198910896,
+          150989.0829812513,
+          141225.78777388894,
+          130336.30292944844,
+          118103.74072731324,
+          104159.04959293257,
+          87784.97985791875,
+          67347.34744795787,
+          45198.97938229133
+        ],
+        "average_crossing_seconds_approx": 129362.17423232216,
+        "final_surface_diffusivity": 3.119799528393524e-12,
+        "final_center_diffusivity": 8.001792414672758e-10,
+        "elapsed_seconds": 18.665385458007222,
+        "restart_note": "0—3h复用Q2；3h的21点四位小数温湿度线性插值至内部网格，未恢复Q2原始高精度末态。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 9.608895470050678e-15,
+        "restart_mode": "excel",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 19.374724583001807,
+        "name": "base"
+      },
+      "sampled": {
+        "finish_seconds": 206921.6015625,
+        "finish_hours": 57.47822265625,
+        "event_bracket_seconds": [
+          206921.591796875,
+          206921.6015625
+        ],
+        "max_final_moisture": 0.14999999847057044,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 80,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 5,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206921.5963120312,
+          206609.06127848866,
+          205670.4512603196,
+          204102.71399580844,
+          201900.6204128985,
+          199056.539925779,
+          195560.09216710905,
+          191397.64217182712,
+          186551.5736082185,
+          180999.24870229242,
+          174711.49299945147,
+          167650.33991805182,
+          159765.5654758173,
+          150989.13646539493,
+          141225.84126032982,
+          130336.35641538943,
+          118103.79421555628,
+          104159.1030754645,
+          87785.0333449795,
+          67347.4009298517,
+          45199.0328539314
+        ],
+        "average_crossing_seconds_approx": 129362.22772181295,
+        "final_surface_diffusivity": 3.1197994670772195e-12,
+        "final_center_diffusivity": 8.001792176536714e-10,
+        "elapsed_seconds": 18.568075625022175,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 5.098580824719191e-15,
+        "restart_mode": "sampled",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 28.91099858301459,
+        "name": "sampled"
+      },
+      "direct": {
+        "finish_seconds": 206925.234375,
+        "finish_hours": 57.47923177083333,
+        "event_bracket_seconds": [
+          206925.224609375,
+          206925.234375
+        ],
+        "max_final_moisture": 0.1499999991413183,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 80,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 5,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206925.23142718113,
+          206612.69649849733,
+          205674.08652088174,
+          204106.34918007304,
+          201904.25566959873,
+          199060.17499321414,
+          195563.72744600795,
+          191401.27730541554,
+          186555.20883730994,
+          181002.88394363763,
+          174715.1282366183,
+          167653.97520791373,
+          159769.20053631047,
+          150992.7717144409,
+          141229.47628954408,
+          130339.99140100786,
+          118107.42934421785,
+          104162.73836566851,
+          87788.66833870037,
+          67351.03589480145,
+          45202.668459402215
+        ],
+        "average_crossing_seconds_approx": 129365.86294629196,
+        "final_surface_diffusivity": 3.1197994943477442e-12,
+        "final_center_diffusivity": 8.001792283880345e-10,
+        "elapsed_seconds": 18.85538062499836,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 9.018693689025213e-15,
+        "restart_mode": "direct",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 18.867519374995027,
+        "name": "direct"
+      },
+      "space_medium": {
+        "finish_seconds": 206917.783203125,
+        "finish_hours": 57.477162000868056,
+        "event_bracket_seconds": [
+          206917.7734375,
+          206917.783203125
+        ],
+        "max_final_moisture": 0.14999999828262267,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 160,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 6,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206917.7773076752,
+          206605.2479609733,
+          205666.65549149047,
+          204098.94758765228,
+          201896.895868614,
+          199052.869737225,
+          195556.48985449944,
+          191394.12167786033,
+          186548.15019230987,
+          180995.93906088048,
+          174708.31536609717,
+          167647.31526134032,
+          159762.71760300975,
+          150986.49413394346,
+          141223.43918023564,
+          130334.23941012105,
+          118102.0224209513,
+          104157.76266349618,
+          87784.24090585545,
+          67346.9302719572,
+          45198.562530547315
+        ],
+        "average_crossing_seconds_approx": 129587.52208014997,
+        "final_surface_diffusivity": 3.1216325029605203e-12,
+        "final_center_diffusivity": 8.001792146458148e-10,
+        "elapsed_seconds": 41.999610333004966,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 6.2247327419579796e-15,
+        "restart_mode": "direct",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 63.917514999979176,
+        "name": "space_medium"
+      },
+      "space_fine": {
+        "finish_seconds": 206915.859375,
+        "finish_hours": 57.476627604166666,
+        "event_bracket_seconds": [
+          206915.849609375,
+          206915.859375
+        ],
+        "max_final_moisture": 0.14999999821906798,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 320,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 7,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206915.85326144108,
+          206603.325376675,
+          205664.7373276885,
+          204097.03684437578,
+          201894.9955287507,
+          199050.98293809316,
+          195554.62006383107,
+          191392.2723186119,
+          186546.32518331203,
+          180994.14242756736,
+          174706.55178865165,
+          167645.58985425753,
+          159761.03625947467,
+          150984.864079352,
+          141221.86884169735,
+          130332.73966020852,
+          118100.6072108347,
+          104156.45031188749,
+          87783.04534765809,
+          67345.70412951204,
+          45197.48910448475
+        ],
+        "average_crossing_seconds_approx": 129666.64989178638,
+        "final_surface_diffusivity": 3.1223370985045384e-12,
+        "final_center_diffusivity": 8.001792136287417e-10,
+        "elapsed_seconds": 81.5761455000029,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 7.881353865000476e-14,
+        "restart_mode": "direct",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 123.52142754200031,
+        "name": "space_fine"
+      },
+      "time_coarse": {
+        "finish_seconds": 206946.015625,
+        "finish_hours": 57.485004340277776,
+        "event_bracket_seconds": [
+          206946.005859375,
+          206946.015625
+        ],
+        "max_final_moisture": 0.14999999820425178,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 160,
+        "dt_3_to_4h_seconds": 1,
+        "dt_after_4h_seconds": 20,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 7,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206946.00946052308,
+          206633.46627871387,
+          205694.8302596548,
+          204127.04926987956,
+          201924.89340865574,
+          199080.73060204848,
+          195584.17998337888,
+          191421.6031259467,
+          186575.38204445344,
+          181022.87447335102,
+          174734.90159981174,
+          167673.49009476675,
+          159788.40674662794,
+          151011.60593550158,
+          141247.856783267,
+          130357.80648038033,
+          118124.51913178073,
+          104178.8488679867,
+          87803.3244879401,
+          67362.75207761033,
+          45209.05148095893
+        ],
+        "average_crossing_seconds_approx": 129611.04940007885,
+        "final_surface_diffusivity": 3.1216310286213176e-12,
+        "final_center_diffusivity": 8.001792133916281e-10,
+        "elapsed_seconds": 25.88032991599175,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 8.430296141390119e-15,
+        "restart_mode": "direct",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 41.70467199999257,
+        "name": "time_coarse"
+      },
+      "time_fine": {
+        "finish_seconds": 206903.662109375,
+        "finish_hours": 57.473239474826386,
+        "event_bracket_seconds": [
+          206903.65234375,
+          206903.662109375
+        ],
+        "max_final_moisture": 0.1499999991861306,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 160,
+        "dt_3_to_4h_seconds": 0.25,
+        "dt_after_4h_seconds": 5,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 5,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206903.65931550533,
+          206591.13703468788,
+          205652.56634202544,
+          204084.89508061323,
+          201882.89533633334,
+          199038.93739920345,
+          195542.64300676508,
+          191380.37904916285,
+          186534.5325447261,
+          180982.46953247584,
+          174695.0205588538,
+          167634.22617189237,
+          159749.87138807052,
+          150973.93660682414,
+          141211.22877991316,
+          130322.45408324114,
+          118090.7725223273,
+          104147.2178592381,
+          87774.69752110097,
+          67339.0180479382,
+          45193.31864287851
+        ],
+        "average_crossing_seconds_approx": 129575.75691553332,
+        "final_surface_diffusivity": 3.121633275176277e-12,
+        "final_center_diffusivity": 8.001792291051708e-10,
+        "elapsed_seconds": 86.7236720000219,
+        "restart_note": "调用方提供的内部末态；来源由检验记录说明。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 1.88212956003458e-14,
+        "restart_mode": "direct",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 137.35546041699126,
+        "name": "time_fine"
+      },
+      "event_tight": {
+        "finish_seconds": 206921.54296875,
+        "finish_hours": 57.478206380208334,
+        "event_bracket_seconds": [
+          206921.54235839844,
+          206921.54296875
+        ],
+        "max_final_moisture": 0.1499999999585876,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 80,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "integral",
+        "event_tolerance_seconds": 0.001,
+        "max_picard_iterations": 5,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.0,
+        "maximum_temporal_increase_location": null,
+        "radial_crossing_seconds_approx": [
+          206921.54282658294,
+          206609.00779341764,
+          205670.39777097947,
+          204102.6605075826,
+          201900.5669235958,
+          199056.48643949404,
+          195560.03867744372,
+          191397.5886861723,
+          186551.52011923192,
+          180999.1952176563,
+          174711.43951026458,
+          167650.28642803486,
+          159765.51198910896,
+          150989.0829812513,
+          141225.78777388894,
+          130336.30292944844,
+          118103.74072731324,
+          104159.04959293257,
+          87784.97985791875,
+          67347.34744795787,
+          45198.97938229133
+        ],
+        "average_crossing_seconds_approx": 129362.17423232216,
+        "final_surface_diffusivity": 3.119799528393524e-12,
+        "final_center_diffusivity": 8.001792414672758e-10,
+        "elapsed_seconds": 25.340378458990017,
+        "restart_note": "0—3h复用Q2；3h的21点四位小数温湿度线性插值至内部网格，未恢复Q2原始高精度末态。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 9.608895470050678e-15,
+        "restart_mode": "excel",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 26.34574099999736,
+        "name": "event_tight"
+      },
+      "harmonic80": {
+        "finish_seconds": 314202.98828125,
+        "finish_hours": 87.27860785590278,
+        "event_bracket_seconds": [
+          314202.978515625,
+          314202.98828125
+        ],
+        "max_final_moisture": 0.1499999988502175,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 80,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "harmonic",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 12,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 0.002813137701654256,
+        "maximum_temporal_increase_location": {
+          "second": 75600.0,
+          "radius_cm": 2.0
+        },
+        "radial_crossing_seconds_approx": [
+          314202.98118064506,
+          313890.5326398852,
+          312953.0462864306,
+          311390.10163060797,
+          309201.0013826799,
+          306384.7755537394,
+          302940.1862513913,
+          298865.7309968605,
+          294159.6401797084,
+          288819.8652362318,
+          282844.0463101853,
+          276229.44600575615,
+          268972.82515599567,
+          261070.21933487765,
+          252516.55176678838,
+          243304.9674076415,
+          233425.69256556893,
+          222864.05927838467,
+          211597.00692282157,
+          199586.65249992878,
+          45157.541807060705
+        ],
+        "average_crossing_seconds_approx": 243583.04771869892,
+        "final_surface_diffusivity": 2.800315559475682e-12,
+        "final_center_diffusivity": 8.001792237293754e-10,
+        "elapsed_seconds": 33.20379737499752,
+        "restart_note": "0—3h复用Q2；3h的21点四位小数温湿度线性插值至内部网格，未恢复Q2原始高精度末态。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 9.412795562498623e-15,
+        "restart_mode": "excel",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 34.2344172919984,
+        "name": "harmonic80"
+      },
+      "harmonic160": {
+        "finish_seconds": 217545.107421875,
+        "finish_hours": 60.42919650607639,
+        "event_bracket_seconds": [
+          217545.09765625,
+          217545.107421875
+        ],
+        "max_final_moisture": 0.14999999868745847,
+        "wettest_radius_cm": 0.0,
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "ambient_temperature_mean": 50.00198059587471,
+        "ambient_moisture_mean": 0.04999571715049656,
+        "cells": 160,
+        "dt_3_to_4h_seconds": 0.5,
+        "dt_after_4h_seconds": 10,
+        "diffusion_face_scheme_after_4h": "harmonic",
+        "event_tolerance_seconds": 0.01,
+        "max_picard_iterations": 8,
+        "maximum_outward_moisture_increase": 0.0,
+        "maximum_temporal_moisture_increase": 3.454764379573483e-06,
+        "maximum_temporal_increase_location": {
+          "second": 82980.0,
+          "radius_cm": 1.9875
+        },
+        "radial_crossing_seconds_approx": [
+          217545.10237556507,
+          217232.58873849493,
+          216294.20673602316,
+          214727.39675202194,
+          212527.7607121836,
+          209688.84665314318,
+          206201.80799741755,
+          202054.88627369376,
+          197232.63190268818,
+          191714.7148965995,
+          185474.06105294163,
+          178473.8254887531,
+          170662.24067758076,
+          161963.31465393823,
+          152258.72225261285,
+          141348.90305936802,
+          128857.59559241903,
+          113952.2165379668,
+          94463.2879572975,
+          68868.76645396411,
+          45184.12622617692
+        ],
+        "average_crossing_seconds_approx": 143853.30537440526,
+        "final_surface_diffusivity": 3.1272242663509782e-12,
+        "final_center_diffusivity": 8.001792211246176e-10,
+        "elapsed_seconds": 52.68644824999501,
+        "restart_note": "0—3h复用Q2；3h的21点四位小数温湿度线性插值至内部网格，未恢复Q2原始高精度末态。",
+        "error_note": "终点括区宽度仅为事件定位误差，不包括离散误差、Q2重启误差及模型误差。",
+        "mass_balance": 9.216646289102419e-15,
+        "restart_mode": "excel",
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 53.700328874983825,
+        "name": "harmonic160"
+      }
+    },
+    "Q4": {
+      "A_base": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206925.341796875,
+        "finish_hours": 57.47926161024306,
+        "event_bracket_seconds": [
+          206925.33203125,
+          206925.341796875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999998904195,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.5673736818237505e-14,
+        "max_material_temporal_moisture_increase": 8.881784197001252e-16,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 19.05542200000491,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 19.057241875008913,
+        "name": "A_base"
+      },
+      "A_space_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206917.9296875,
+        "finish_hours": 57.47720269097222,
+        "event_bracket_seconds": [
+          206917.919921875,
+          206917.9296875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.149999999921115,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.0100852616197503e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 39.947837915999116,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 39.95047874999,
+        "name": "A_space_medium"
+      },
+      "A_time_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "A",
+        "appendix": 3,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 206911.142578125,
+        "finish_hours": 57.4753173828125,
+        "event_bracket_seconds": [
+          206911.1328125,
+          206911.142578125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999942888503,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 6.922567094721565e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 40.61830075000762,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 40.620273208012804,
+        "name": "A_time_medium"
+      },
+      "B_base": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90896.40625,
+        "finish_hours": 25.24900173611111,
+        "event_bracket_seconds": [
+          90896.396484375,
+          90896.40625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999941035871,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 6.791952621236252e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 17.397169333999045,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 17.39812158298446,
+        "name": "B_base"
+      },
+      "B_space_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90893.876953125,
+        "finish_hours": 25.248299153645835,
+        "event_bracket_seconds": [
+          90893.8671875,
+          90893.876953125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999949018308,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.3336452596042508e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 7,
+        "elapsed_seconds": 35.14078945800429,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 35.142710166983306,
+        "name": "B_space_medium"
+      },
+      "B_time_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "B",
+        "appendix": 3,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 90885.703125,
+        "finish_hours": 25.246028645833334,
+        "event_bracket_seconds": [
+          90885.693359375,
+          90885.703125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999328424932,
+        "final_radius_cm": 1.203,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 9.404242090942504e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 34.19258504197933,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 34.19372199999634,
+        "name": "B_time_medium"
+      },
+      "C_base": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467460.72265625,
+        "finish_hours": 129.85020073784722,
+        "event_bracket_seconds": [
+          467460.712890625,
+          467460.72265625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999854760793,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 9.926699984883754e-15,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 43.72429691601428,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 43.73047591600334,
+        "name": "C_base"
+      },
+      "C_space_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467440.8984375,
+        "finish_hours": 129.84469401041667,
+        "event_bracket_seconds": [
+          467440.888671875,
+          467440.8984375
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999871986686,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.8111873656630007e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 90.14445049999631,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 90.15513020800427,
+        "name": "C_space_medium"
+      },
+      "C_time_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "C",
+        "appendix": 4,
+        "shrink": false,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 467446.40625,
+        "finish_hours": 129.84622395833333,
+        "event_bracket_seconds": [
+          467446.396484375,
+          467446.40625
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999997390745,
+        "final_radius_cm": 2.0,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.420721575261126e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 4,
+        "elapsed_seconds": 93.7066087500134,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 93.71310987501056,
+        "name": "C_time_medium"
+      },
+      "D_base": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183947.177734375,
+        "finish_hours": 51.09643825954861,
+        "event_bracket_seconds": [
+          183947.16796875,
+          183947.177734375
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999808039294,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.4454668399041256e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 33.91175187501358,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 33.91417941599502,
+        "name": "D_base"
+      },
+      "D_space_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 160,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183940.60546875,
+        "finish_hours": 51.09461263020833,
+        "event_bracket_seconds": [
+          183940.595703125,
+          183940.60546875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.1499999994175982,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.751611574757251e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 59.801550584001234,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 59.80453404202126,
+        "name": "D_space_medium"
+      },
+      "D_time_medium": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183935.13671875,
+        "finish_hours": 51.09309353298611,
+        "event_bracket_seconds": [
+          183935.126953125,
+          183935.13671875
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999832954725,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 2.0898315757650007e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 53.88949583299109,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 53.89234349998878,
+        "name": "D_time_medium"
+      },
+      "D_space_fine": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 320,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183938.9453125,
+        "finish_hours": 51.094151475694446,
+        "event_bracket_seconds": [
+          183938.935546875,
+          183938.9453125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999999915492,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 3.2392389424357513e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 6,
+        "elapsed_seconds": 103.27277820801828,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 103.27690754199284,
+        "name": "D_space_fine"
+      },
+      "D_time_fine": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 0.25,
+        "late_dt_s": 2.5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183929.12109375,
+        "finish_hours": 51.09142252604167,
+        "event_bracket_seconds": [
+          183929.111328125,
+          183929.12109375
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999577113995,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 4.5627989404202514e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 4,
+        "elapsed_seconds": 86.74101024999982,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 86.74335354199866,
+        "name": "D_time_fine"
+      },
+      "D_joint": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 160,
+        "nominal_early_dt_s": 0.5,
+        "late_dt_s": 5,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183928.564453125,
+        "finish_hours": 51.091267903645836,
+        "event_bracket_seconds": [
+          183928.5546875,
+          183928.564453125
+        ],
+        "event_tolerance_seconds": 0.01,
+        "max_final_moisture": 0.14999999955803422,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.7937721025316257e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 83.9147757079918,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 83.91785012499895,
+        "name": "D_joint"
+      },
+      "D_event_tight": {
+        "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+        "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+        "group": "D",
+        "appendix": 4,
+        "shrink": true,
+        "cells": 80,
+        "nominal_early_dt_s": 1,
+        "late_dt_s": 10,
+        "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+        "finish_seconds": 183947.17407226562,
+        "finish_hours": 51.096437242296005,
+        "event_bracket_seconds": [
+          183947.17346191406,
+          183947.17407226562
+        ],
+        "event_tolerance_seconds": 0.001,
+        "max_final_moisture": 0.14999999996075764,
+        "final_radius_cm": 1.2,
+        "ambient_means": [
+          50.00198059587471,
+          0.04999571715049656
+        ],
+        "plateau_interval_seconds": [
+          9164,
+          14400
+        ],
+        "radius_extrapolated": false,
+        "max_mass_residual_relative": 1.4454668399041256e-14,
+        "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+        "max_picard_iterations": 5,
+        "elapsed_seconds": 26.171280875016237,
+        "signature": {
+          "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+          "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+          "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+          "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+          "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+          "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+          "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+          "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+          "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+          "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+          "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+          "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+        },
+        "elapsed_s": 26.173281374998624,
+        "name": "D_event_tight"
+      }
+    }
+  },
+  "workbooks": {
+    "Q1": {
+      "T_radial_headers_correct": true,
+      "T_shape": [
+        1800,
+        22
+      ],
+      "T_times_correct": true,
+      "T_mismatches": 207,
+      "T_max_stored_difference": 0.00010000000000331966,
+      "T_format_errors": 0,
+      "C_radial_headers_correct": true,
+      "C_shape": [
+        1800,
+        22
+      ],
+      "C_times_correct": true,
+      "C_mismatches": 5,
+      "C_max_stored_difference": 9.999999999998899e-05,
+      "C_format_errors": 0
+    },
+    "Q2": {
+      "T_radial_headers_correct": true,
+      "T_shape": [
+        10800,
+        22
+      ],
+      "T_times_correct": true,
+      "T_mismatches": 0,
+      "T_max_stored_difference": 0.0,
+      "T_format_errors": 0,
+      "C_radial_headers_correct": true,
+      "C_shape": [
+        10800,
+        22
+      ],
+      "C_times_correct": true,
+      "C_mismatches": 0,
+      "C_max_stored_difference": 0.0,
+      "C_format_errors": 0
+    },
+    "Q3": {
+      "rows_correct": true,
+      "columns_correct": true,
+      "time_max_error": 3.125000512227416e-05,
+      "time_rounding_pass": true,
+      "mismatches": 0,
+      "format_errors": 0
+    },
+    "Q4": {
+      "rows_correct": true,
+      "columns_correct": true,
+      "time_max_error": 3.4374999813735485e-05,
+      "time_rounding_pass": true,
+      "mismatches": 0,
+      "format_errors": 0
+    }
+  },
+  "profile_differences": {
+    "Q3 space_fine / space_medium": {
+      "C_profile_max": 5.541644721385186e-06,
+      "C_common_nodes_max": 5.541644721385186e-06
+    },
+    "Q3 time_fine / space_medium": {
+      "C_profile_max": 5.902924719336511e-05,
+      "C_common_nodes_max": 5.902924719336511e-05
+    },
+    "Q4 D_space_fine / D_space_medium": {
+      "T_profile_max": 2.7764457399825915e-10,
+      "T_common_nodes_max": 2.7764457399825915e-10,
+      "C_profile_max": 0.0020445637477836537,
+      "C_common_nodes_max": 8.161250185878544e-06
+    },
+    "Q4 D_time_fine / D_time_medium": {
+      "T_profile_max": 1.1229879959273603e-07,
+      "T_common_nodes_max": 1.1229879959273603e-07,
+      "C_profile_max": 3.640266327231689e-05,
+      "C_common_nodes_max": 3.640266327231689e-05
+    }
+  },
+  "environment": {
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "numpy": "2.5.3",
+    "generated_at": "2026-09-13T04:04:52.628320+08:00",
+    "analysis_code_sha256": {
+      "test_validation.py": "61e424f88bcc646484f7c22c698f945fa05b67dca2725ff4052fa8d71dd90390",
+      "build_report.py": "629fdad70f5ae09849d6a1df148eb02fca7c9c3dfa2979c06cd00d4619b26b03",
+      "run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+      "audit_events.py": "6837353b4a5d6dea3d824dc7623088ff6cdb7af4c9912cba981a4777c29f13f4",
+      "audit_q1_input.py": "ffbbbb35ffed43a2b4fe7d6d7202d41ab06b288233a21336207348749f7b62ec"
+    },
+    "raw_attachment_sha256": "7ef32870abeef420b89560b2530ff60dfe4255917805151d89988d0311af9dd7"
+  },
+  "independent_audit": {
+    "Q2_heat_equation_balance_relative": 1.2565383872495636e-14,
+    "Q2_minimum_internal_moisture": 1.008106358405564,
+    "Q3_event": {
+      "left_max": 0.1500000028032145,
+      "right_max": 0.1499999999585876,
+      "width_s": 0.009765625,
+      "passes": true
+    },
+    "Q4_event": {
+      "left_max": 0.1500000030946991,
+      "right_max": 0.14999999808039294,
+      "width_s": 0.009765625,
+      "passes": true
+    },
+    "signature": {
+      "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+      "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+      "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+      "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+      "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+      "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+      "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+      "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+      "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+      "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+      "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+      "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+    }
+  },
+  "Q1_raw_input_audit": {
+    "workbook": {
+      "T_radial_headers_correct": true,
+      "T_shape": [
+        1800,
+        22
+      ],
+      "T_times_correct": true,
+      "T_mismatches": 208,
+      "T_max_stored_difference": 0.00010000000000331966,
+      "T_format_errors": 0,
+      "C_radial_headers_correct": true,
+      "C_shape": [
+        1800,
+        22
+      ],
+      "C_times_correct": true,
+      "C_mismatches": 6,
+      "C_max_stored_difference": 9.999999999998899e-05,
+      "C_format_errors": 0
+    },
+    "difference": {
+      "T_max": 8.534978945817784e-08,
+      "T_location": [
+        1081,
+        20
+      ],
+      "T_paper": 5.770849043074122e-08,
+      "T_rounded_changes": 1,
+      "C_max": 2.0677564416260452e-07,
+      "C_location": [
+        1049,
+        20
+      ],
+      "C_paper": 6.228475779579412e-08,
+      "C_rounded_changes": 1
+    }
+  },
+  "Q1_four_decimal_input_audit": {
+    "T_radial_headers_correct": true,
+    "T_shape": [
+      1800,
+      22
+    ],
+    "T_times_correct": true,
+    "T_mismatches": 0,
+    "T_max_stored_difference": 0.0,
+    "T_format_errors": 0,
+    "C_radial_headers_correct": true,
+    "C_shape": [
+      1800,
+      22
+    ],
+    "C_times_correct": true,
+    "C_mismatches": 0,
+    "C_max_stored_difference": 0.0,
+    "C_format_errors": 0
+  },
+  "inputs_and_production_unchanged": true
+}

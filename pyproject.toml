@@ -1,0 +1,13 @@
+[project]
+name = "cumcm2026"
+version = "0.1.0"
+description = "Heat and moisture transfer modeling for CUMCM 2026 Problem A"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.3",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.5",
+    "torch>=2.14.0",
+]

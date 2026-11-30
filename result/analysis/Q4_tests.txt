@@ -1,0 +1,20 @@
+test_analysis_exports_only_merged_files_and_invalidates_old_validation (test_q4_model.Q4Test.test_analysis_exports_only_merged_files_and_invalidates_old_validation) ... ok
+test_appendix4_and_kelvin (test_q4_model.Q4Test.test_appendix4_and_kelvin) ... ok
+test_closed_nonuniform_diffusion_preserves_mass (test_q4_model.Q4Test.test_closed_nonuniform_diffusion_preserves_mass) ... ok
+test_closed_uniform_shrink_does_not_change_dry_basis_moisture (test_q4_model.Q4Test.test_closed_uniform_shrink_does_not_change_dry_basis_moisture) ... ok
+test_event_checks_noncentral_maximum (test_q4_model.Q4Test.test_event_checks_noncentral_maximum) ... ok
+test_factorial_identity (test_q4_model.Q4Test.test_factorial_identity) ... ok
+test_fixed_radius_matches_existing_integral_step (test_q4_model.Q4Test.test_fixed_radius_matches_existing_integral_step) ... ok
+test_input_radius_interpolation_and_environment_switch (test_q4_model.Q4Test.test_input_radius_interpolation_and_environment_switch) ... ok
+test_integral_face_accuracy_both_appendices (test_q4_model.Q4Test.test_integral_face_accuracy_both_appendices) ... ok
+test_open_shrink_mass_balance_and_adsorption (test_q4_model.Q4Test.test_open_shrink_mass_balance_and_adsorption) ... ok
+test_physical_sampling_outside_is_missing (test_q4_model.Q4Test.test_physical_sampling_outside_is_missing) ... ok
+test_report_sections_replace_without_losing_other_sections (test_q4_model.Q4Test.test_report_sections_replace_without_losing_other_sections) ... ok
+test_stage_half_loss_and_nonmonotone_fallback (test_q4_model.Q4Test.test_stage_half_loss_and_nonmonotone_fallback) ... ok
+test_template_output_and_four_decimal_storage (test_q4_model.Q4Test.test_template_output_and_four_decimal_storage) ... ok
+test_time_limit_is_not_reported_as_finish (test_q4_model.Q4Test.test_time_limit_is_not_reported_as_finish) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.259s
+
+OK

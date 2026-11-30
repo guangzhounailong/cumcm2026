@@ -1,0 +1,49 @@
+{
+  "model_sha256": "a9400755e6ea5a21896ff04f57b0b3e893c89024882e1d45c1b312490b74a91d",
+  "inputs_sha256": "3a5947d982a0456751ce4b55b2f92c21174bbf766f37912993cfa9d9592aef5b",
+  "group": "D",
+  "appendix": 4,
+  "shrink": true,
+  "cells": 80,
+  "nominal_early_dt_s": 0.5,
+  "late_dt_s": 5,
+  "early_dt_note": "前4h还在每秒插值节点截断，实际步长不超过1s。",
+  "finish_seconds": 183935.13671875,
+  "finish_hours": 51.09309353298611,
+  "event_bracket_seconds": [
+    183935.126953125,
+    183935.13671875
+  ],
+  "event_tolerance_seconds": 0.01,
+  "max_final_moisture": 0.14999999832954725,
+  "final_radius_cm": 1.2,
+  "ambient_means": [
+    50.00198059587471,
+    0.04999571715049656
+  ],
+  "plateau_interval_seconds": [
+    9164,
+    14400
+  ],
+  "radius_extrapolated": false,
+  "max_mass_residual_relative": 2.0898315757650007e-14,
+  "max_material_temporal_moisture_increase": 1.3322676295501878e-15,
+  "max_picard_iterations": 5,
+  "elapsed_seconds": 53.88949583299109,
+  "signature": {
+    "result/Q1/solve_temperature_q1.py": "eda9c1ea1e8541be1ae6e3ff4501067a06ee49ea80bd91a1259e0108a40e5bdc",
+    "result/Q1/solve_moisture_q1.py": "1ba0aeb57355ebfdddacaa6f133032c6bef1b1093300c8abed823869f0ea432e",
+    "result/Q2/q2_model.py": "e5f3b5eeff0f0f634e47d363786169c6a85e76c1e988da79d00d386032fb9f6f",
+    "result/Q3/solve_moisture_q3.py": "5f891eaa9a1bd823039fc64f47771ede776b03bcae8714059c12444872533421",
+    "result/Q4/q4_model.py": "55cfba0205b134136506a6c769c72588373cab179afeec8911ae4b62cfd4db50",
+    "result/analysis/run_validation.py": "aad72f9b3cf8029580ac0a9093ba44be3da186f2e786bbd40497298e0a4a01f8",
+    "result/pre/附件1_每秒分段线性插值.xlsx": "27f6d6e9a1a5015c2e1382611e931e2158ae1962dab77bf995d9f475fe3b0a37",
+    "CUMCM2026Problems/A题/附件/附件2.xlsx": "5563acbfa4b4afb10cc6c03e2207e5369bf39da27576672aff14cc5c32e704af",
+    "result/Q1/result1.xlsx": "fbad7842fcaf69e858ab19cbbebb1f61177a1a48985ebfaa6b2505f4d706946e",
+    "result/Q2/result2.xlsx": "808baf358335c16dde563f993496970b71ac3dce04deb4a4b440144d1d98e81b",
+    "result/Q4/result4.xlsx": "55618ca8e12b3eedfe90c053549457effbaa862e7bb85e33cdeee2b667c6f9c5",
+    "result/Q3/result3.xlsx": "91c33d43ec7ad7848bd4097c2f4cb87c0109da36a4608dee0955401e4aab66e5"
+  },
+  "elapsed_s": 53.89234349998878,
+  "name": "D_time_medium"
+}
